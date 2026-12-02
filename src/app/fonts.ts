@@ -30,7 +30,7 @@ export const textFont = EB_Garamond({
   weight: ['400'],
 });
 
-export const courierFont = Courier_Prime({ weight: ['400']});
+export const courierFont = Courier_Prime({ weight: ['400'] });
 
 export const comfortaaFont = Comfortaa();
 

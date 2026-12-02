@@ -4,11 +4,18 @@
         <title>Capgras Mag</title>
         <link>https://capgrasmag.com</link>
         <description>A Literary Journal of Undiagnosable Writing</description>
-        <lastBuildDate>Wed, 17 Dec 2025 15:56:27 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 16:34:58 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>All rights reserved</copyright>
+        <item>
+            <title><![CDATA[Capgras Volume Three]]></title>
+            <link>https://www.capgrasmag.com/volumes</link>
+            <guid isPermaLink="true">https://www.capgrasmag.com/volumes</guid>
+            <pubDate>Invalid Date</pubDate>
+            <description><![CDATA[with works from Thom Eichelberger-Young, Sebastian Hunter, Ian Lockaby, Jenkin Benson, Emma Winsor Wood, Chloe Bliss Snyder, Blair Enright, Rebecca Hawkes, Jacob Schepers, Alexis Almeida]]></description>
+        </item>
         <item>
             <title><![CDATA[Capgras Volume Two]]></title>
             <link>https://www.capgrasmag.com/volumes</link>
