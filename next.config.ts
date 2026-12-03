@@ -17,6 +17,7 @@ const nextConfig: NextConfig = {
     ];
   },
   transpilePackages: ['next-mdx-remote'],
+	reactCompiler: true,
 };
 
 export default nextConfig;
