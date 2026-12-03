@@ -6,10 +6,10 @@ const startFreq = `${startXFreq} ${startYFreq}`;
 const finalFreq = `${startXFreq * 2} ${startYFreq * 2}`;
 
 const Footer = () => (
-  <div className="top-0 mt-2 flex w-full pb-4 perspective-normal">
+  <div className="perspective-normal top-0 mt-2 flex w-full pb-4">
     <h2
       style={style}
-      className="-scale-y--100 font-header mx-auto rotate-x-10 text-5xl tracking-wide text-slate-800 transition-all duration-500 hover:duration-200 motion-safe:hover:tracking-widest sm:text-8xl md:text-9xl"
+      className="rotate-x-10 mx-auto -scale-y--100 font-header text-5xl tracking-wide text-slate-800 transition-all duration-500 hover:duration-200 motion-safe:hover:tracking-widest sm:text-8xl md:text-9xl"
     >
       CAPGRAS
     </h2>

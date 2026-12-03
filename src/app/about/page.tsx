@@ -4,8 +4,8 @@ import { titleFont } from '../fonts';
 
 export default async function About() {
   const workers = await getData();
-  const formattedWorkers = workers.map((worker, i) => (
-    <section className="mx-4 max-w-sm md:max-w-xs" key={i}>
+  const formattedWorkers = workers.map((worker) => (
+    <section className="mx-4 max-w-sm md:max-w-xs" key={worker.author}>
       <div>
         <h2 style={titleFont.style} className="mt-8 text-3xl text-slate-700">
           {worker.author}
